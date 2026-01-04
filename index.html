@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Great bedding</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+
+
+    <style>
+  body {
+      background-color: #ffffff;
+      color: #000000;
+  }
+
+  body.dark-mode {
+      background-color: #3f0ea3;
+      color: #ffffff;
+  }
+</style>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+    const themeToggleButton = document.getElementById("themeToggle");
+    const bodyElement = document.body;
+
+    // Check for saved theme in localStorage
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+        bodyElement.className = savedTheme;
+    }
+
+    themeToggleButton.addEventListener("click", function() {
+        if (bodyElement.classList.contains("dark-mode")) {
+            bodyElement.classList.remove("dark-mode");
+            localStorage.setItem("theme", "");
+        } else {
+            bodyElement.classList.add("dark-mode");
+            localStorage.setItem("theme", "dark-mode");
+        }
+    });
+});
+
+  </script>  
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+    const greetingElement = document.getElementById("greeting");
+    const dateElement = document.getElementById("currentDate");
+    
+    const now = new Date();
+    const hour = now.getHours();
+    
+    let greeting = "";
+    if (hour < 12) {
+        greeting = "Good morning!";
+    } else if (hour < 18) {
+        greeting = "Good afternoon!";
+    } else {
+        greeting = "Good evening!";
+    }
+    
+    greetingElement.textContent = greeting;
+    
+    // Format the date
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    const formattedDate = now.toLocaleDateString('en-US', options);
+    
+    dateElement.textContent = `Today is ${formattedDate}`;
+});
+
+</script>
+
+</head>
+
+<div id="greeting" class="text-center mb-3"></div>
+<div id="currentDate" class="text-center mb-3" ></div>
+
+
+<body class="bg-primary">
+    <div class="container-fluid">
+        <section class="bg-success row">
+            <div class="col-md-12">
+                <nav class="navbar navbar-expand-lg bg-light navbar-light">
+                    <h1>Omari Bedroom Collection</h1>
+                    <button class="navbar-toggler" data-bs-target="#navbarcollapse" data-bs-toggle="collapse">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarcollapse">
+                        
+                        <div class="navbar-nav ms-auto">
+                            <a href="contact.html" class="nav-link">Contact us</a>
+                            <a href="about us.html" class="nav-link">About us</a>
+                            <!-- <span id="cartCount" class="badge bg-secondary">0</span> -->
+                            <button id="themeToggle" class="btn btn-secondary">Toggle Theme</button>
+
+
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </section>
+        <br><br>
+
+        <section class="row">
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed1.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>6*6 bed</h4>
+                        <p>a 6*6 bed equiped with similar matress also coming with a flowered light green duvet to match the bed frame. </p>
+                        <b class="text-warning">KES 34,000</b><br>
+            <button  class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">10% off</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed2.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>5*5 bed</h4>
+                        <p>comes with a bright white duvet with two pairs of pillows</p>
+                        <b class="text-warning">KES 24,000</b><br>
+            <button class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">17% off</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed3.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>modern minimalist bed setup</h4>
+                        <p>Dark navy with neatly layered grey and blue pillows are also included</p>
+                        <b class="text-warning">KES 54,450</b><br>
+            <button class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">6% off</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed4.jpeg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>vibrant decorative bed</h4>
+                        <p>floral-patterned duvet with blue and beige leaf design</p>
+                        <b class="text-warning">KES 32,999</b><br>
+            <button class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">10% off</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="row">
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed5.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>Bright white bedroom window curtains</h4>
+                        <p>ideal for bedrooms with large windows</p>
+                        <b class="text-warning">KES 4,300</b><br>
+            <button class="badge bg-success">Purchase</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed6.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>luxurious bed </h4>
+                        <p>comes with alight purple sheer moquito net designed as a full canopy covering the entire bed giving a luxurious feel</p>
+                        <b class="text-warning">KES 72,000</b><br>
+            <button class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">7% off</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed8.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>White linen pillows</h4>
+                        
+                        <b class="text-warning">KES 1,500 (per pair)</b><br>
+            <button class="badge bg-success">Purchase</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="row">
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed9.jpeg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>Heart flowered bedsheet</h4>
+                        <b class="text-warning">KES 1,300</b><br>
+            <button class="badge bg-success">Purchase</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed10.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>White cotton pillow</h4>
+                        <b class="text-warning">KES 1,000</b><br>
+            <button class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">5% off</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed11.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>Modern stylish bed</h4>
+                        <p>comes with awarm orange duvet paired with dark grey and charcoal pillows for contrast</p>
+                        <b class="text-warning">KES 41,999</b><br>
+            <button class="badge bg-success">Purchase</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="images/bed12.jpg" class="mx-auto" height="200" width="70%" alt="">
+                    <div class="card-body">
+                        <h4>Simple minimalist bed design</h4>
+                        <p>comes with a light coloured duvet with subtle black pattrens</p>
+                        <b class="text-warning">KES 24,500</b><br>
+            <button class="badge bg-success">Purchase</button>
+                        <span class="badge bg-danger">19% off</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="row bg-warning">
+            <!-- <div class="col-md-4">
+                <h3>Contact us</h3>
+
+                <form id="contactForm">
+                    <input 
+                        type="text" 
+                        id="name" 
+                        class="form-control mb-2" 
+                        placeholder="Enter your name"
+                    >
+
+                    <input 
+                        type="email" 
+                        id="email" 
+                        class="form-control mb-2" 
+                        placeholder="Enter email"
+                    >
+
+                    <textarea 
+                        id="message" 
+                        class="form-control mb-2" 
+                        rows="3" 
+                        placeholder="Leave a comment"
+                    ></textarea>
+
+                    <small id="errorMsg" class="text-danger"></small><br>
+
+                    <button type="submit" class="btn btn-danger">
+                        Send Message
+                    </button>
+                </form>
+            </div> -->
+            <div class="col-md-4">
+                <h3>Stay connected</h3><br>
+                <!-- <img src="images/fb.png" class="mx-auto" height="65" width="11%" alt=""> -->
+                <a href=""><img src="images/fb.png" alt=""></a>
+                <a href=""> <img src="images/in.png" alt=""></a>
+                <img src="images/x.png" alt="">
+                <p class="text-white">You may also find us in the above social platforms</p>
+
+            </div>
+        </section>
+        <footer class="bg-dark text-white text-center">
+            <p>Developed by Omari Edgah. &COPY; 2026. All Rights Reserved</p>
+        </footer>
+    </div>
+
+</body>
+</html>
